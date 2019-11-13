@@ -6,8 +6,6 @@ const router = express.Router();
 
 // Use model
 const Items = require("../../models/Items");
-const testname = "test";
-const testprice = "testprice";
 
 // Get
 router.get("/", (req, res) => {
